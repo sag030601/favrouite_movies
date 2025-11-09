@@ -1,0 +1,38 @@
+{
+	"info": {
+		"_postman_id": "9cc0a123-0aa9-4ce6-9ad5-70e21b214c1b",
+		"name": "favrouite_movies",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "32703547"
+	},
+	"item": [
+		{
+			"name": "createMovies",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Inception\",\r\n  \"type\": \"movie\",\r\n  \"director\": \"Christopher Nolan\",\r\n  \"budget\": 160000000,\r\n  \"location\": \"Los Angeles, USA\",\r\n  \"duration\": 148,\r\n  \"year\": 2010,\r\n  \"time\": \"02:28:00\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/movies",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"movies"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
